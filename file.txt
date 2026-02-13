@@ -4,4 +4,8 @@ This Is Third Line
 WELCOME TO GIT BASH HERE 
 naresh kolli
 
+<<<<<<< HEAD
 this is the line in branch b1.
+=======
+this changing into b1 branch
+>>>>>>> b1
